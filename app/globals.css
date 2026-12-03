@@ -67,11 +67,17 @@
 }
 
 @layer base {
-  * {
-    @apply border-border;
-  }
-  body {
-    @apply bg-background text-foreground;
+  :root {
+    --font-sans: var(--geist-sans);
+    --font-mono: var(--geist-mono);
+
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+
+    /* Keep the rest of your existing variables */
   }
 }
 

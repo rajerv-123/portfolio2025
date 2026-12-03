@@ -17,7 +17,7 @@ import {
 import { Button } from "@/components/ui/button";
 
 interface ProjectCardProps {
-  id?: number;
+  id?: string | number;
   title: string;
   description: string;
   imageUrl: string | StaticImageData;

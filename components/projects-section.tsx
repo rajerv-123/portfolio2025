@@ -36,6 +36,7 @@ const portfolioItems = [
     demoLink: "https://v0-weather-app-3duqy4utjuc.vercel.app/",
     repoLink: "#",
   },
+  
   {
     id: 4,
     title: "LMS - Educational Platform",
@@ -46,7 +47,7 @@ const portfolioItems = [
     repoLink: "#",
   },
   {
-    id: 4,
+    id: 5,
     title: "CreativeHub",
     description:
       "Objective: Create a custom-coded landing page using HTML, CSS, and JavaScript for a creative agency.",
@@ -55,14 +56,15 @@ const portfolioItems = [
     repoLink: "https://github.com/rajerv-123/CreativeHub",
   },
   {
-    id: 5,
+    id: 6,
     title: "Multi-Theme Switcher",
     description:
-      "Objective: This is a dynamic, responsive, and accessible <Header /> component built with React, React Router, and Tailwind CSS. It supports both desktop and mobile layouts, scroll awareness, and light/dark theming.",
+      "Objective: This is a dynamic, responsive, and accessible Header component built with React, React Router, and Tailwind CSS. It supports both desktop and mobile layouts, scroll awareness, and light/dark theming.",
     imageUrl: multi,
     demoLink: "https://multi-theme-switcher-s2iv.vercel.app/",
     repoLink: "https://github.com/rajerv-123/multi-theme-switcher",
   },
+
 
   // {
   //   id: 5,
